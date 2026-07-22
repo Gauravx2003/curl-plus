@@ -1,0 +1,16 @@
+method: GET
+url: $base_url/users/5
+headers:
+  Accept: application/json
+auth:
+  type: bearer
+  token: $auth_token
+body: null
+expect:
+  status: 200
+  schema:
+    type: object
+    required:
+      - id
+      - name
+      - email
